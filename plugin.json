@@ -1,0 +1,17 @@
+{
+  "name": "i-am-bored",
+  "displayName": "I Am Bored",
+  "version": "1.0.0",
+  "description": "Say \"I am bored\" and get one surprising page, picked for you.",
+  "author": {
+    "name": "RohanK"
+  },
+  "license": "MIT",
+  "keywords": [
+    "bored",
+    "surprise",
+    "discovery",
+    "links",
+    "curiosity"
+  ]
+}
