@@ -13,5 +13,6 @@
     "discovery",
     "links",
     "curiosity"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }
